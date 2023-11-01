@@ -454,10 +454,10 @@ perPage | Int | 페이지 당 결과 수 | O
 >
 > | 대상         | 로깅 형태                     |        식별 구분     |
 > |--------------|------------------------------|--------------------------|
-> | method call  | [시간] [호출 메서드 명] call | {고객 식별값}        |
-> | parameter    | [시간] [파라미터 값] | {고객 식별값}              |
-> | exception    | [시간] {예외 메시지} {stack trace} | {고객 식별값}   |
-> | sql query    | [시간] {쿼리 내용} | {고객 식별값}                   |
+> | method call  | [시간] [호출 메서드 명] call | {traceId}        |
+> | parameter    | [시간] [파라미터 값] | {traceId}              |
+> | exception    | [시간] {예외 메시지} {stack trace} | {traceId}   |
+> | sql query    | [시간] {쿼리 내용} | {traceId}                   |
 >  + 식별 불가 고객: anonymous 처리
  
 > #### b. 개발 환경 별 로그 레벨
